@@ -2,7 +2,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const entry =
-  "Grandma's chicken noodle soup: simmer the carcass 90 minutes with a parmesan rind, half a lemon off the heat — steam, silky broth, slurpable noodles, and we're eight again, home sick on purpose.";
+  "Grandma's chicken noodle soup: simmer the carcass 90 minutes with a parmesan rind, ladle over wide noodles — silky broth, salty steam, and suddenly we're eight again, home sick on purpose.";
 
 if (
   entry.includes("\n") ||

@@ -2,11 +2,11 @@
 
 # Taste of Home: One Line, One Trick
 
-> Grandma's chicken noodle soup: simmer the carcass 90 minutes with a parmesan rind, half a lemon off the heat — steam, silky broth, slurpable noodles, and we're eight again, home sick on purpose.
+> Grandma's chicken noodle soup: simmer the carcass 90 minutes with a parmesan rind, ladle over wide noodles — silky broth, salty steam, and suddenly we're eight again, home sick on purpose.
 
 ## Why
 
-The line names a familiar home dish and gives one concrete, doable trick — a long carcass simmer with a parmesan rind, finished with lemon off the heat — then lands the memory in a wry childhood detail.
+The line names a familiar home dish and gives one concrete, doable trick — a long carcass simmer with a parmesan rind, ladled over wide noodles — then lands the memory in a wry childhood detail.
 
 ## Run
 
